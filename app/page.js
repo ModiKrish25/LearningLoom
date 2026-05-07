@@ -98,7 +98,7 @@ export default function Home() {
 
         <h2 className="text-3xl font-extrabold text-brand-purple">KS2 All-Through Reporting</h2>
         <p className="mt-4 text-gray-500 max-w-2xl mx-auto">
-          Assess and report across KS2 with Mirodo's time-saving, all-through reporting tool.
+          Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.
         </p>
         
         <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-16 text-left">
