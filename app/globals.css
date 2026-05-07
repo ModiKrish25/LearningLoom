@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #4052d6;
+  --color-brand-pink: #eb2d81;
+  --color-brand-yellow: #f8c946;
+  --color-brand-purple: #2b1f4b;
+  --color-brand-light-purple: #9078eb;
+  --color-brand-light-blue: #3cb8f2;
+  --color-brand-green: #37c7a5;
+}
+
+body {
+  color: #1a1a1a;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* Custom utilities */
+.text-gradient {
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
